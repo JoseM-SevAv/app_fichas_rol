@@ -8,6 +8,8 @@ La aplicación que nos hará ricos.
 
 [Tutorial de Java propio](https://github.com/JoseM-SevAv/app_fichas_rol/blob/main/data/tutojava.md) (en nuestro propio repositorio de Github).
 
+[Tutorial de como hacer apps](https://www.youtube.com/watch?v=Gd4QQtQz5DE) en Youtube.
+
 ### Esquema principal:
 
 <div align="center">
