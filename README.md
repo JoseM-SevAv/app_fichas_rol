@@ -10,6 +10,8 @@ La aplicación que nos hará ricos.
 
 [Tutorial de como hacer apps](https://www.youtube.com/watch?v=Gd4QQtQz5DE) en Youtube.
 
+[Interfaces gráficas de usuario](https://cs.uns.edu.ar/~mlg/ipoo/downloads/Presentaciones%20y%20Apuntes/5.GUI/ApuntesIPOO_GUI.pdf) en internet.
+
 ### Esquema principal:
 
 <div align="center">
